@@ -1,5 +1,2 @@
-
-# Week 2: Youtube Videos
-
-## Christian:
+* [Week 2: Youtube Videos](HW02)
 
